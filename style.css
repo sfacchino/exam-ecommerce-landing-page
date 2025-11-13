@@ -84,6 +84,7 @@ main {
 	border-radius: 6px;
 	padding: 5px 10px;
 	height: max-content;
+    margin-top: 33px;
 }
 .both {
 	display: flex;
@@ -111,6 +112,7 @@ main {
 	border: none;
 	background-color: #f6f8fd;
 	cursor: pointer;
+    font-size: 15px;
 }
 .addtocart {
 	display: flex;
@@ -125,7 +127,7 @@ h1 {
 	width: 70%;
 }
 .plusmoins:hover {
-	background-color: #ffab6a;
+	opacity: 50%;
 }
 .addtocart:hover {
 	background-color: #ffab6a;
