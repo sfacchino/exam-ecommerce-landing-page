@@ -1,0 +1,151 @@
+body {
+	display: flex;
+	justify-content: center;
+	min-height: 100vh;
+}
+main {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	font-weight: 700;
+	font-family: "Kumbh Sans";
+
+	position: relative;
+}
+.snk3 {
+	width: 88px;
+	height: 88px;
+	object-fit: cover;
+	border-radius: 10px;
+}
+.snk2 {
+	width: 88px;
+	height: 88px;
+	object-fit: cover;
+	border-radius: 10px;
+}
+.snk4 {
+	width: 88px;
+	height: 88px;
+	object-fit: cover;
+	border-radius: 10px;
+}
+.snk5 {
+	width: 88px;
+	height: 88px;
+	object-fit: cover;
+	border-radius: 10px;
+}
+.snk1 {
+	width: 445px;
+	height: 445px;
+	object-fit: cover;
+	border-radius: 15px;
+}
+.p1 {
+	color: #69707d;
+	letter-spacing: 2px;
+}
+.p2 {
+	color: #69707d;
+	font-weight: 400;
+	width: 60%;
+}
+.p3 {
+	color: #69707d;
+	text-decoration: line-through;
+}
+.rightpage {
+	display: flex;
+	flex-direction: column;
+	width: 50%;
+}
+.allsneakers {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	flex-direction: column;
+	gap: 30px;
+	width: 50%;
+}
+.bottomsneakers {
+	display: flex;
+	gap: 30px;
+}
+.price {
+	display: flex;
+	justify-content: start;
+	flex-direction: column;
+}
+.pourcent {
+	background-color: #1d2026;
+	color: white;
+	width: max-content;
+	border-radius: 6px;
+	padding: 5px 10px;
+	height: max-content;
+}
+.both {
+	display: flex;
+	flex-direction: row;
+	gap: 20px;
+}
+.prixreduc {
+	font-size: 28px;
+}
+.add {
+	display: flex;
+	gap: 40px;
+	background-color: #f6f8fd;
+	height: max-content;
+	padding: 0px 20px;
+	border-radius: 10px;
+}
+.bottomadd {
+	display: flex;
+	flex-direction: row;
+	gap: 30px;
+}
+.plusmoins {
+	color: #ff7e1b;
+	border: none;
+	background-color: #f6f8fd;
+	cursor: pointer;
+}
+.addtocart {
+	display: flex;
+	background-color: #ff7e1b;
+	padding: 0px 60px;
+	border-radius: 10px;
+	gap: 12px;
+	cursor: pointer;
+}
+h1 {
+	font-size: 44px;
+	width: 70%;
+}
+.plusmoins:hover {
+	background-color: #ffab6a;
+}
+.addtocart:hover {
+	background-color: #ffab6a;
+}
+.sp {
+	width: 17px;
+}
+.snk2:hover {
+	opacity: 50%;
+	cursor: pointer;
+}
+.snk3:hover {
+	opacity: 50%;
+	cursor: pointer;
+}
+.snk4:hover {
+	opacity: 50%;
+	cursor: pointer;
+}
+.snk5:hover {
+	opacity: 50%;
+	cursor: pointer;
+}
